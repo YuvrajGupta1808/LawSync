@@ -1,0 +1,5 @@
+cua-computer
+python-dotenv
+fastapi
+uvicorn
+pydantic
