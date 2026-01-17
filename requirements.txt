@@ -1,0 +1,7 @@
+openai
+pandas
+python-dotenv
+matplotlib
+seaborn
+fastapi
+uvicorn
